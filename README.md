@@ -1,6 +1,6 @@
 # Doc Intelligence API
 
-API em Laravel que implementa uma API para o processamento assíncrono de documentos utilizando Inteligência Artificial. O sistema extrai metadados dos arquivos, gerencia níveis de confiança (confidence level), lida com fluxos de falhas automatizados e suporta intervenção humana para correções.
+API em Laravel que implementa o processamento assíncrono de documentos utilizando Inteligência Artificial. O sistema extrai metadados dos arquivos, gerencia níveis de confiança (confidence level), lida com fluxos de falhas automatizados e suporta intervenção humana para correções.
 
 ## Como foi pensado
 A fatial vertical principal desta aplicação é: 
